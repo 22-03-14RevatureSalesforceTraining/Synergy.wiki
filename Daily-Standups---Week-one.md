@@ -13,3 +13,5 @@ Carlos Concepcion - Completed flexbox froggy and flukeout css selector game. Wor
 Mechale McDonald - Working through trailhead badges. To do: flexblox froggy. Roadblock: working job on top of training, time management between both is difficult.
 
 Deepika Chandran - Completed flexbox froggy. Working on trailhead badge for git and github basics. Studying HTML/CSS basics. Roadblocks: 2 kids, distractions + time management.
+
+Jordan Tyree - Set up VSCode IDE. Finished flexbox froggy. Working on: Trailhead badge for git and github. Learning on YouTube. Roadblocks: Finding direction in what coding skills to learn.
