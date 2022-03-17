@@ -1,5 +1,19 @@
 Team Synergy-Ladder daily standups Week One
 
+March 17, 2022
+
+Orion Twitty - Completed: Reviewed JavaScript modules and notes. To do: Flexbox froggy, github trailhead badge. Roadblock: Continues to have large work load between school and training.
+
+Mechale McDonald - Completed: Trailhead badge for github, practiced using git/github with Reis and Carlos, most of flexbox froggy. To do: Finish flexbox froggy, project 0 wireframe. Roadblocks: Work/school/training time management.
+
+Deepika Chandran - Completed: trailhead badge for github basics, javascript/html/css studying. Github push/pull practice with Reis. Studied javascript modules. To do: Create HTML webpages, project 0 wireframes. Roadblocks: Nothing significant
+
+Carlos Concepcion - Completed: Trailhead badge for github basics. Command line trailhead badge. Studied github push/pull with Deepika, Reis and Mechale. To do: Wireframe for project 0. Roadblock: No significant roadblocks.
+
+Tim Hinga: Completed: Javascript modules study. Study notes from day 3 lectures. To do: Finish trailhead badge on github basics. Project 0 wireframe. Roadblocks: Minor responsibilities, and finding work/life balance.
+
+Reis Taylor: Completed: Worked with Deepika, Carlos, and Mechale on cloning a remote repository, working locally, and pushing to remote. Began Javascript trailhead badge. To do: Schedule time for team to work together on github. Roadblocks: Patience and understanding with team.
+
 March 16, 2022
 
 Timothy Hinga - Completed flexbox Froggy. Currently working on trailhead badges (Git and Github workflow). Roadblocks: I am a gaming fiend.
