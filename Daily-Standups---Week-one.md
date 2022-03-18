@@ -3,7 +3,7 @@ Team Synergy-Ladder daily standups Week One
 March 18, 2022 
 
 Timothy Hinga - 
-Completed Github basics, modern javascript development badges. Project 0 wireframe. Researched ARIA. 
+\nCompleted Github basics, modern javascript development badges. Project 0 wireframe. Researched ARIA. 
 To do: Get a good start on Project 0 HTML/CSS/Javascript files. 
 Roadblocks - Grandpas funeral tomorrow, time management for getting out there and preparing.
 
