@@ -1,5 +1,37 @@
 Team Synergy-Ladder daily standups Week One
 
+March 18, 2022 
+
+Timothy Hinga - 
+Completed Github basics, modern javascript development badges. Project 0 wireframe. Researched ARIA. 
+To do: Get a good start on Project 0 HTML/CSS/Javascript files. 
+Roadblocks - Grandpas funeral tomorrow, time management for getting out there and preparing.
+
+Orion Twitty - 
+Completed: GitHub basics badge, Flexbox Froggy, Project 0 Wireframe, ARIA research. 
+To do: Get started on project 0 HTML. 
+Roadblocks: Drive back home, go to work, school, and training time management.
+
+Deepika Chandran - 
+Completed: Basic HTML/CSS/Javascript program linking them together. Studied covered material from training. 
+To do: Work on Project 0 HTML code. 
+Roadblocks: Go shopping and birthday party!
+
+Carlos Concepcion - 
+Completed: HTML/CSS/Javascript program linking them together. ARIA research. Project 0 wireframe. Kanban board cards for Project 0. 
+To do: Project 0 Javascript file. 
+Roadblocks: Havent learned APIs yet!
+
+Mechale McDonald - 
+Completed: Flexbox Froggy, most of github trailhead badge. Merging/pull/push files on GitHub. Researched ARIA. Project 0 wireframe. 
+To do: Project 0 HTML/CSS/Javascript. Continue studying JavaScript.
+Roadblocks: Losing time today for prior engagements. Dealing with loss of a recent loved one, final sendoff this weekend.
+
+Reis Taylor - 
+Completed: Modern Javascript development badge, JavaScript skills for salesforce developers badge, pushed wireframe to team GitHub repo, studied promises.
+To do: HTML/CSS/Javascript files typed out.
+Roadblocks: Baby shower to attend tomorrow, still finding the proper dosing on medication.
+
 March 17, 2022
 
 Orion Twitty - Completed: Reviewed JavaScript modules and notes. To do: Flexbox froggy, github trailhead badge. Roadblock: Continues to have large work load between school and training.
