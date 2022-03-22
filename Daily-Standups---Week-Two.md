@@ -1,3 +1,35 @@
+March 22, 2022
+Timothy Hinga - 
+Completed: Quizzes, project 0 presentation, pushed branch of project 0 to github.
+To Do: Trailhead badges
+Roadblocks: None
+
+Carlos Concepcion - 
+Completed: Quizzes, project 0 presentation, practiced presentation, pushed project 0 to github
+To Do: Trailhead badges
+Roadblocks: None
+
+Orion Twitty - 
+Completed: Quizzes, project 0 presentation, branch on github for project 0
+To Do: Trailhead badges
+Roadblocks: School
+
+Deepika Chandran -
+Completed: Quizzes, project 0 presentation
+To Do: Push project to github
+Roadblocks: Time management
+
+Mechale McDonald - 
+Completed: Project 0 html/css/javascript, project 0 presentation and practice
+To Do: push project to github
+Roadblocks: Time management
+
+Reis Taylor - 
+Completed: Project 0, project 0 presentation, quizzes
+To Do: Push project to team github, remove wrong repo
+Roadblocks: Need more knowledge of materials
+
+
 March 21, 2022
 
 Timothy Hinga -
