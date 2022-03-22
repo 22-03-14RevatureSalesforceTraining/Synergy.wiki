@@ -26,7 +26,7 @@ Roadblocks: Time management
 
 Reis Taylor - 
 Completed: Project 0, project 0 presentation, quizzes
-To Do: Push project to team github, remove wrong repo
+To Do: Push project to team github
 Roadblocks: Need more knowledge of materials
 
 
