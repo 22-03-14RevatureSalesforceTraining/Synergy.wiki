@@ -30,6 +30,8 @@ To Do: Push project to team github, remove wrong repo
 Roadblocks: Need more knowledge of materials
 
 
+***
+
 March 21, 2022
 
 Timothy Hinga -
