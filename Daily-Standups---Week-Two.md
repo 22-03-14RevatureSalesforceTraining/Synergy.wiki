@@ -1,4 +1,4 @@
-March 23, 2022
+March 23, 2022 - 
 Tim -
 Completed: Three assigned badges
 To Do: Work ahead on some badges so I can follow lectures better
@@ -29,7 +29,7 @@ Completed: Six badges!
 To Do: One assigned badge, layout of trailhead playground, global actions
 Roadblocks: Staying patien, Chatter w/ mobile Salesforce app
 
-
+***
 
 March 22, 2022
 Timothy Hinga - 
