@@ -1,3 +1,36 @@
+March 23, 2022
+Tim -
+Completed: Three assigned badges
+To Do: Work ahead on some badges so I can follow lectures better
+Roadblocks: Sleep
+
+Carlos - 
+Completed: One badge
+To Do: Two more badges
+Roadblocks: Time management
+
+Orion - 
+Complete: One trailhead badge
+To Do: Two more badges
+Roadblocks: Sleep
+
+Deepika - 
+Completed: Two trailhead badges, read basics of Salesforce
+To Do: Finish more badges
+Roadblocks: None
+
+Mechale -
+Completed: Two trailhead badges
+To Do: One more assigned plus more badges to understand material
+Roadblocks: Time management, lots to do
+
+Reis - 
+Completed: Six badges!
+To Do: One assigned badge, layout of trailhead playground, global actions
+Roadblocks: Staying patien, Chatter w/ mobile Salesforce app
+
+
+
 March 22, 2022
 Timothy Hinga - 
 Completed: Quizzes, project 0 presentation, pushed branch of project 0 to github.
