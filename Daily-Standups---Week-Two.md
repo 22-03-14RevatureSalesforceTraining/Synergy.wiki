@@ -1,3 +1,36 @@
+March 24, 2022 - </br>
+Tim  - 
+Completed: Trailhead badge on data modeling
+To Do: Work security super badge
+Roadblocks: Burnt out from information yesterday/video games
+
+Orion - 
+Completed: Assigned trailhead badge on data modeling
+To Do: Study notes from 3/23.
+Roadblocks: Video games
+
+Carlos - 
+Completed: Data modeling trailhead badge, Service Cloud, and Create a process for support trailhead badges
+To Do: Lead and Opportunities for Lightning Experience badge, security badge
+Roadblocks: Time management
+
+Deepika -  
+Completed: Data modeling trailhead badge, studied materials covered
+To Do: Create an app in salesforce
+Roadblocks: None
+
+Mechale -
+Completed: Trailhead badges
+To Do: Case management, data management badges, study information from 3/23
+Roadblocks: Work/time management
+
+Reis -
+Completed: Data modeling badge, Lightning Experience Customization badge
+To Do: Service Cloud for Lightning badge, complete trailblazer program April 2
+Roadblock: Daughter birthday party
+
+***
+
 March 23, 2022 - 
 Tim -
 Completed: Three assigned badges
