@@ -31,7 +31,7 @@ Roadblock: Daughter birthday party
 
 ***
 
-March 23, 2022 - 
+March 23, 2022 - <br/>
 Tim -
 Completed: Three assigned badges
 To Do: Work ahead on some badges so I can follow lectures better
@@ -64,7 +64,7 @@ Roadblocks: Staying patien, Chatter w/ mobile Salesforce app
 
 ***
 
-March 22, 2022
+March 22, 2022 <br/>
 Timothy Hinga - 
 Completed: Quizzes, project 0 presentation, pushed branch of project 0 to github.
 To Do: Trailhead badges
@@ -98,7 +98,7 @@ Roadblocks: Need more knowledge of materials
 
 ***
 
-March 21, 2022
+March 21, 2022 <br/>
 
 Timothy Hinga -
 Completed: Project 0 Base Requirements - HTML/CSS/Javascript
