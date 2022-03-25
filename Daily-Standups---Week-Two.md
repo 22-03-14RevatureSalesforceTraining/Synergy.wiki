@@ -1,3 +1,37 @@
+March 25, 2022 - <br/>
+Tim - 
+Completed: Lookup Regex and VLookup
+To Do: Security Superbadge
+Roadblocks: Procrastination
+
+Orion - 
+Completed: Trailhead badges
+To Do: Superbadge
+Roadblocks: Video games
+
+Deepika -
+Completed: Vlookup, Regex study. Security 
+To Do: Security superbadge
+Roadblocks: Dr. Appt. Washington D.C. trip this week
+
+Mechale - 
+Completed: Security Trailhead badges
+To Do: More badges, continue studying material
+Roadblocks: None
+
+Carlos - 
+Completed: Assigned badges, studied regex
+To Do: More badges
+Roadblocks: Time
+
+Reis - 
+Completed: 5 badges
+To Do: Get lightning app builder working
+Roadblocks: Lightning app builder
+
+
+***
+
 March 24, 2022 - <br/>
 Tim  - 
 Completed: Trailhead badge on data modeling
