@@ -1,4 +1,39 @@
-March 28, 2022 -
+March 29, 2022 - <br/>
+Tim Hinga - 
+Completed: Flow Builder module, Quizzes
+To Do: Project 1, redo UI Quiz
+Roadblocks: Stress
+
+Orion Twitty - 
+Completed:  Flow builder module, 3 quizzes
+To Do: Redo UI quiz
+Roadblocks: Schoolwork
+
+Carlos Concepcion -
+Completed: 6 Trailhead badges, Security superbadge, all 3 quizzes
+To Do: ERD day for Project 1
+Roadblocks: None
+
+Mechale McDonald - 
+Completed: 3 quizzes, worked on trailhead badges
+To Do: ERD and Project 1
+Roadblocks: Splitting hours between jobs
+
+Deepika Chandran - 
+Completed: 3 quizzes, Flow Builder module on trailhead
+To Do: ERD diagram for Project 1
+Roadblocks: Build confidence
+
+Reis Taylor - 
+Completed: Flow basics module, created notecards on material covered
+To Do: Design ERD for a Thai Sauce company, meet with Nam to discuss preparations for QC, work on confidence level
+Roadblocks: Not knowing how to bring value to team mates
+
+
+
+
+***
+March 28, 2022 - <br/>
 Tim Hinga -
 Completed: Security superbadge, studied lecture
 To Do: Project 1 overview
