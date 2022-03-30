@@ -1,3 +1,36 @@
+March 30, 2022 - <br/>
+Tim Hinga -  
+Completed: ERD for Project 1, assigned trailhead badge
+To Do: Flesh out Project 1 a bit more, get started setting up my org
+Roadblocks: Creativity
+
+Orion Twitty - 
+Completed: ERD for Project 1, study lecture notes for 1 on 1
+To Do: Trailhead badge, Project 1
+Roadblocks: Studying time takes away from Project 1 time
+
+Mechale McDonald - 
+Completed: ERD for Project 1, trailhead badges
+To Do: Commit to GitHub, continue working on project and studying
+Roadblocks: Working second job/time management
+
+Deepika Chandran -
+Completed: ERD for Project 1, assigned trailhead badges,  flow & articles
+To Do: Project 1, finish article badge
+Roadblocks: Alot of tasks, not enough time
+
+Carlos Concepcion - 
+Completed: ERD for Project 1, assigned trailhead badge, and related badge
+To Do: Project 1
+Roadblocks: Trailhead locked him out
+
+Reis Taylor - 
+Completed: Knowledge trailhead badge, ERD for Project 1, created Project 1 Org, Kanban board items
+To Do: Set up multiple users, work on Project 1
+Roadblocks: Lack of sleep
+
+***
+
 March 29, 2022 - <br/>
 Tim Hinga - 
 Completed: Flow Builder module, Quizzes
