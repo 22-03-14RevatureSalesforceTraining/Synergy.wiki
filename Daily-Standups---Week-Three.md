@@ -1,3 +1,36 @@
+March 31, 2022 - <br/>
+Tim - 
+Completed: Trailhead badges configuration & setup, Admin Cert Study guide configuration & setup
+To Do: Project 1, continue preparing for Admin Cert Exam, submit ERD to GitHub
+Roadblocks: Too much to do, too little time
+
+Orion -
+Completed: Trailhead badges, set up Study guide
+To Do: Project 1, continue studying for Admin Cert Exam
+Roadblocks: School work
+
+Deepika -
+Completed:  Create objects and profiles for Project 1, submit ERD
+To Do: Keep working on Project 1, study lecture materials 
+
+Mechale - 
+Completed: Trailhead badges, started Project 1, basic objects & ERD
+To Do: Get Focus on Force set up, work on Project 1, study
+Roadblocks: Working and keeping up with pace of training/cert exam
+
+Carlos - 
+Completed: Trailhead badges, Mountaineer!! Set up Focus on Force study materials
+To Do: Project 1
+Roadblocks: Time management
+
+Reis - 
+Completed: Trailhead badges, configured sales path for wholesale opportunities. Configured wholesale and retail products and pricebooks
+To Do: Finish setting up Web-To-Lead on website, need to completely revamp website to fit Project 1
+Roadblocks: Being productive during waking hours / getting more sleep
+
+
+***
+
 March 30, 2022 - <br/>
 Tim Hinga -  
 Completed: ERD for Project 1, assigned trailhead badge
