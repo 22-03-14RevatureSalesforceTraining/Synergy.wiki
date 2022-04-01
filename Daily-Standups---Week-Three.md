@@ -1,3 +1,37 @@
+April 1, 2022
+Tim -
+Completed: Trailhead badges
+To Do: Admin super set superbadges, Project 1
+Roadblocks: None
+
+Mechale - 
+Completed: Trailhead badges, worked on Project 1
+To Do: Project 1, study for ADM certification test
+Roadblocks: Working second job
+
+Orion -
+Completed: Trailhead badges
+To Do: More trailhead, Project 1
+Roadblocks: Sleep
+
+Deepika - 
+Completed: Reports and Dashboards trailhead badges
+To Do: Project 1, study for QC
+Roadblocks: None
+
+Reis - 
+Completed: Designed and implemented three assignment rules to determine Lead assignment. Designed and implemented web-to-lead. Ensured cases are configured to accurately represent business needs. Designed and implemented Email-to-Case and three Assignment rules relating to case escalations within my org's customer support queue. Created custom Service app and designed custom layout with the case tab existing a subtab of the contact tab.
+To Do: Customize the Quote path to only two steps. Fix layout issues. Complete all eight security requirements and add both one object-specific action and one global quick-action
+Roadblocks: None
+
+Carlos - 
+Completed: Set up objects for Project 1
+To Do: Work hard on Project 1
+Roadblocks: Busy schedule / time management
+
+
+***
+
 March 31, 2022 - <br/>
 Tim - 
 Completed: Trailhead badges configuration & setup, Admin Cert Study guide configuration & setup
