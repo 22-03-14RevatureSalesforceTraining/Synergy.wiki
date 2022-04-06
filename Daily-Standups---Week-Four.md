@@ -1,3 +1,36 @@
+April 6, 2022
+Tim Hinga - 
+Completed: Project 1 base requirements, prepared live demo
+To Do: Prepare for ADM cert, prepare to learn Apex, sleep
+Roadblocks: Stress
+
+Carlos Concepcion - 
+Completed: Project 1 base requirements, prepared presentation
+To Do: Take every practice exam for ADM cert
+Roadblocks: Time management
+
+Orion Twitty - 
+Completed: Project 1 as much as possible, worked on presentation
+To Do: Take practice exams for ADM cert
+Roadblocks: School Project due yesterday
+
+Mechale McDonald - 
+Completed: Project 1, presentation for project 1
+To Do: Work on practice exams for ADM cert, take ADM cert test
+Roadblocks: Working/Time
+
+Deepika Chandran - 
+Completed: Project 1 base requirements, presentation, Focus on Force studied slides
+To Do: Study more about Apex and LWC
+Roadblocks: Lack of confidence / Time management
+
+Reis Taylor - 
+Completed: Logging into org
+To Do: Start preparing for project presentation, study for adm cert and take it
+Roadblocks: Dont have admin privileges in own org, no sleep
+
+***
+
 April 5, 2022  <br/>
 Tim Hinga - 
 Completed: Practice exams, Quizzes for Rev Pro, Security Cloud, Sales Cloud, User Profiles
