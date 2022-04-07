@@ -1,4 +1,27 @@
-April 6, 2022
+April 7, 2022 <br/>
+Tim Hinga - 
+Completed: Rev Pro quizzes, Flow presentation
+To Do: Study for ADM cert, learn some Apex
+Roadblocks: None
+
+Carlos Concepcion - 
+Completed: Practice Exams
+To Do: More practice exams, take test tomorrow
+Roadblocks: None
+
+Orion Twitty - 
+Completed: Quizzes, practice exams
+To Do: Study for ADM cert exam
+Roadblocks: School work
+
+Deepika Chandran - 
+Completed: Flows presentation, Focus on Force study material
+To Do: Study about Apex triggers
+Roadblocks: None
+
+***
+
+April 6, 2022 <br/>
 Tim Hinga - 
 Completed: Project 1 base requirements, prepared live demo
 To Do: Prepare for ADM cert, prepare to learn Apex, sleep
