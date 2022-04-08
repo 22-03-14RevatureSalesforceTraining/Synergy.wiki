@@ -1,3 +1,32 @@
+April 8, 2022 <br/>
+Tim Hinga -
+Completed: Quizzes, practice exams
+To Do: Prepare for and take ADM cert
+Roadblocks: None
+
+Carlos Concepcion - 
+Completed: Practice exams, studied
+To Do: ADM cert tonight!!
+Roadblocks: None
+
+Orion Twitty - 
+Completed: Practice exams, studied
+To Do: Study more, adm cert on sunday
+Roadblocks: Sleep
+
+Deepika Chandran - 
+Completed: Studied more on flows, basic Apex & program
+To Do: Focus on Force study materials
+Roadblocks: None
+
+Reis Taylor - 
+Completed: Took ADM cert
+To Do: Schedule ADM cert take 2
+Roadblocks: Exam availability
+
+
+***
+
 April 7, 2022 <br/>
 Tim Hinga - 
 Completed: Rev Pro quizzes, Flow presentation
