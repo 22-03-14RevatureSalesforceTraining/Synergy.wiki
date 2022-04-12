@@ -1,3 +1,27 @@
+April 12, 2022 <br/>
+Tim Hinga - 
+Completed: Two basic trailhead badges
+To Do: Study and learn Apex material
+Roadblocks: None
+
+Carlos Concepcion - 
+Completed: Studied Revature notes
+To Do: Trailhead badges
+Roadblocks: Getting enough sleep
+
+Deepika Chandran - 
+Completed: Watched videos of upcoming revature material
+To Do: Study visual force and Aura components
+Roadblocks: Guest staying at home
+
+Reis Taylor -
+Completed: Reports and Dashboards badge, made notecards
+To Do: Learn the class methods for Apex data types
+Roadblocks: Wife's birthday celebration
+
+
+***
+
 April 11, 2022 <br/>
 Tim Hinga - 
 Completed: ADM certification exam
