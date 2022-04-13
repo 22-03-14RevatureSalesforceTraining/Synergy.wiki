@@ -1,3 +1,26 @@
+April 13, 2022
+Tim Hinga - 
+Completed: Learned basics of Apex
+To Do: Study and learn more Apex
+Roadblocks: None
+
+Deepika Chandran - 
+Completed: Wrote enhanced for loop and studied Revature notes
+To Do: Learn more about bit shift
+Roadblocks: Wifi issues
+
+Reis Taylor - 
+Completed: 41st trailhead badge
+To Do: Study Focus on Force admin exam
+Roadblocks: Admin Exam
+
+Carlos Concepcion - 
+Completed: Study covered materials, Apex basics
+To Do: Badges on Apex 
+Roadblocks: None
+
+***
+
 April 12, 2022 <br/>
 Tim Hinga - 
 Completed: Two basic trailhead badges
