@@ -1,3 +1,25 @@
+April 14, 2022
+Tim Hinga - 
+Completed: Basic Apex trailhead badge
+To Do: Finish Apex Basics & Database badge
+Roadblocks: Burnt out
+
+Carlos Concepcion - 
+Completed: Basic Apex trailhead badge, studying, developer console experience
+To Do: Apex Basics & Database badge, keep studying
+Roadblocks: Time management
+
+Deepika Chandran - 
+Completed: Studied List, Set, DML operations
+To Do: Apex Basics & Database badge
+Roadblocks: Issue with trailhead
+
+Reis Taylor - 
+Completed: Time sheet, slept 9 hours
+To Do: Keep prepping for ADM cert, must get higher score Carlos
+Roadblocks: Studying for ADM cert during new content
+***
+
 April 13, 2022
 Tim Hinga - 
 Completed: Learned basics of Apex
