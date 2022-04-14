@@ -1,4 +1,4 @@
-April 14, 2022
+April 14, 2022 <br/>
 Tim Hinga - 
 Completed: Basic Apex trailhead badge
 To Do: Finish Apex Basics & Database badge
@@ -20,7 +20,7 @@ To Do: Keep prepping for ADM cert, must get higher score Carlos
 Roadblocks: Studying for ADM cert during new content
 ***
 
-April 13, 2022
+April 13, 2022 <br/>
 Tim Hinga - 
 Completed: Learned basics of Apex
 To Do: Study and learn more Apex
