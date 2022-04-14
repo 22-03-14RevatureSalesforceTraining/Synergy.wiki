@@ -1,13 +1,13 @@
 April 14, 2022 <br/>
 Tim Hinga - 
-Completed: Basic Apex trailhead badge
-To Do: Finish Apex Basics & Database badge
-Roadblocks: Burnt out
+* Completed: Basic Apex trailhead badge
+* To Do: Finish Apex Basics & Database badge
+* Roadblocks: Burnt out
 
 Carlos Concepcion - 
-Completed: Basic Apex trailhead badge, studying, developer console experience
-To Do: Apex Basics & Database badge, keep studying
-Roadblocks: Time management
+* Completed: Basic Apex trailhead badge, studying, developer console experience
+* To Do: Apex Basics & Database badge, keep studying
+* Roadblocks: Time management
 
 Deepika Chandran - 
 Completed: Studied List, Set, DML operations
