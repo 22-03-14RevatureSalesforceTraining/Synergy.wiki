@@ -1,3 +1,26 @@
+April 15, 2022 <br/>
+Tim Hinga - 
+Completed: Trigger assignment
+To Do: Apex badges, study material from the week
+Roadblocks: None
+
+Deepika Chandran - 
+Completed: Trigger assignment
+To Do: Study material from the week
+Roadblocks: None
+
+Carlos Concepcion - 
+Completed: Trigger assignment, study covered materials
+To Do: Apex badges
+Roadblocks: None
+
+Reis Taylor - 
+Completed: Studying for ADM cert exam, Apex Academy Triggers
+To Do: Test classes on Apex Academy, 9 badges
+Roadblocks: Team focus
+
+***
+
 April 14, 2022 <br/>
 Tim Hinga - 
 Completed: Basic Apex trailhead badge
