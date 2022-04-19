@@ -1,3 +1,26 @@
+April 19, 2022 <br/>
+Tim Hinga - 
+Completed: Quizzes on revature pro
+To Do: Project 2
+Roadblocks: None
+
+Carlos Concepcion - 
+Completed: Quiz on rev pro, planning out project 2
+To Do: More project 2 work, more trailhead badges
+Roadblocks: None
+
+Deepika Chandran -
+Completed: Quizzes on Rev Pro, worked with Carlos on ERD for project 2
+To Do: Study VisualForce, Project 2
+Roadblocks: VisualForce is new 
+
+Reis Taylor - 
+Completed: Met with Dr. Got off medication that had been giving panic attacks 4 hours a day
+To Do: Work with Synergy-Ladder to create a path forward with design and implementation of Project 2
+Roadblocks: Less than yesterday! ADM test is tomorrow
+
+***
+
 April 18, 2022 <br/>
 Tim Hinga - 
 Completed: Apex badges on covered materials
