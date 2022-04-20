@@ -1,3 +1,20 @@
+April 20, 2022 <br/>
+Tim Hinga - 
+Completed: Basic Organization setup for Project 2, Trailhead badges SOSL, Triggers
+To Do: Project 2, Visualforce badge
+Roadblocks: Lack of focus
+
+Carlos Concepcion - 
+Completed: Studied, setup custom objects and flows for Project 2
+To Do: Keep working on Project 2
+Roadblocks: Time management
+
+Deepika Chandran - 
+Completed: Worked on project 2, workflow, setup queues
+To Do: Work on Project 2, learn more on Visualforce
+Roadblocks: Time management
+***
+
 April 19, 2022 <br/>
 Tim Hinga - 
 Completed: Quizzes on revature pro
