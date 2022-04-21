@@ -1,3 +1,27 @@
+April 21, 2022 <br/>
+Tim Hinga -
+Completed: Platform events badge
+To Do: API Integration badges, VisualForce badge, finish setting up Project 2, start programmatic project 2
+Roadblocks: None
+
+Deepika Chandran - 
+Completed: Platform events badge, apex basics & database badge, admin & developer maintenance badges
+To Do: Visualforce page, API integration badges & project 2
+Roadblocks: Personal things
+
+Carlos Concepcion - 
+Completed: Platform events badge, studying and reading api examples
+To Do: Project 2, more badges (api integration & visualforce)
+Roadblocks: None
+
+Reis Taylor - 
+Completed: Admin certification exam, 
+To Do: Learn about triggers, complete trailhead badges: Apex basics, Experience cloud basics, set up customer site, platform events basics, REST SOAP API, Visual force basics, whatever else I need to learn to complete my portion of the project.
+Roadblocks: Catching up in short period after completing exam
+
+
+***
+
 April 20, 2022 <br/>
 Tim Hinga - 
 Completed: Basic Organization setup for Project 2, Trailhead badges SOSL, Triggers
