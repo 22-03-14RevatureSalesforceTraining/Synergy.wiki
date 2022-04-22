@@ -1,3 +1,26 @@
+April 22, 2022 <br/>
+Tim Hinga - 
+Completed: Badges, planned out some Project 2
+To Do: Auto Launch flow, process builder, trigger
+Roadblocks: Sick :(
+
+Carlos Concepcion - 
+Completed: Opportunity trigger
+To Do: Approval process, after-save flow, platform event
+Roadblocks: None
+
+Reis Taylor - 
+Completed: Trailhead badges, expeditioner! SOQL, SOSL, DML, Apex
+To Do: Project 2
+Roadblocks: Playing catch up
+
+Deepika Chandran - 
+Completed: Visualforce page for Project 2, writing triggers
+To Do: Sales & Service Cloud peripheral requirements, handler class for trigger, Integration for project 2
+Roadblocks: Implementing new topics
+
+***
+
 April 21, 2022 <br/>
 Tim Hinga -
 Completed: Platform events badge
