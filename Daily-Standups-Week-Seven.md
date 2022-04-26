@@ -1,3 +1,26 @@
+April 26, 2022 <br/>
+Tim Hinga - 
+Completed: Project 2 presentation, study notes, started apex integration badge
+To Do: Aura components badge, study more apex integration
+Roadblocks: Sick
+
+Deepika Chandran - 
+Completed: Project 2 presentation, study for Visualforce
+To Do: Study more apex integration
+Roadblocks: Time management
+
+Carlos Concepcion - 
+Completed: Project 2 presentation
+To Do: Alot of studying to catch up
+Roadblocks: Fast pace
+
+Reis Taylor - 
+Completed: Handful of notecards on visualforce
+To Do: Figure out issues with Salesforce Org's Developer Console - Nothing is saving
+Roadblocks: Not being able to save Developer Console in any trailhead developer orgs, sick
+
+***
+
 April 25, 2022 <br/>
 Tim Hinga - 
 Completed: Project 2 requirements & presentation
