@@ -1,3 +1,26 @@
+April 27, 2022 <br/>
+Tim Hinga - 
+Completed: Studied for QC, started Aura basics
+To Do: Aura learning, Pokedex hackathon, portfolio
+Roadblocks: Sick
+
+Carlos Concepcion - 
+Completed: Studied last week materials, looked into Aura basics, full night sleep
+To Do: Portfolio, trailmixes
+Roadblocks: None
+
+Deepika Chandran - 
+Completed: Test class for assignment, studied Aura basics
+To Do: Do some coding on Aura, portfolio, send certification details to Peter
+Roadblocks: None
+
+Reis Taylor - 
+Completed: 51st trailhead badge
+To Do: 5 more badges
+Roadblocks: Behind, sick, sick and tired of lectures
+
+***
+
 April 26, 2022 <br/>
 Tim Hinga - 
 Completed: Project 2 presentation, study notes, started apex integration badge
