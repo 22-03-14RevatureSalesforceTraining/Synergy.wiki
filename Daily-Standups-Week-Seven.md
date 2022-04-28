@@ -1,3 +1,26 @@
+April 28, 2022 <br/>
+Tim Hinga - 
+Completed: Connected Pokedex to API, connected API results in js controller to the view, learned about Events
+To Do: Finish extracting necessary data from Json result, create a battler method, incorporate Events to break Pokedex into components
+Roadblocks: New topic
+
+Deepika Chandran - 
+Completed: Aura components trailhead badges, portfolio
+To Do: Project, external api calls
+Roadblocks: Hard learning new material
+
+Carlos Concepcion - 
+Completed: Pokedex api integration, connected to view
+To Do: Work more on pokedex
+Roadblocks: Not enough time to sleep
+
+Reis Taylor - 
+Completed: 2 trailhead badges
+To Do: Aura components, aura components core concepts, aura components tips and gotchas
+Roadblocks: Sick
+
+***
+
 April 27, 2022 <br/>
 Tim Hinga - 
 Completed: Studied for QC, started Aura basics
