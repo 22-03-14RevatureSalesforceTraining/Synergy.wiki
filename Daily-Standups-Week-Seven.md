@@ -1,3 +1,21 @@
+April 29, 2022 <br/>
+Carlos Concepcion - 
+Completed: Retrieving info from API
+To Do: Pretty up Pokedex, start battler
+Roadblocks: Nested API calls not returning data
+
+Tim Hinga - 
+Completed: Retrieving info from API, badge on Aura basics
+To Do: Learn about events to connect Lightning Components, graphical part of Pokedex, create a battler
+Roadblocks: Async issues with fetch and cmp.set
+
+Deepika Chandran - 
+Completed: Portfolio, write basic program to retrieve records from apex controller
+To Do: HTML & Javascript, finish Pokedex, start on battler
+Roadblocks: Hands-on practice in coding
+
+***
+
 April 28, 2022 <br/>
 Tim Hinga - 
 Completed: Connected Pokedex to API, connected API results in js controller to the view, learned about Events
