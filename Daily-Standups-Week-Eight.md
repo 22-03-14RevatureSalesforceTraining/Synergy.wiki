@@ -1,3 +1,21 @@
+May 3, 2022 <br/>
+Tim Hinga - 
+Completed: Pokedex, basic battler, quizzes
+To Do: Beef up battler
+Roadblocks: Time time time
+
+Carlos Concepcion - 
+Completed: Styling Pokedex, components for poke battler, quizzes
+To Do: Prepare for QC and presentation
+Roadblocks: Time management
+
+Deepika Chandran - 
+Completed: Quizzes, finish Pokedex styling and component bundling
+To Do: Portfolio, prepare for QC
+Roadblocks: Gaining knowledge in new topics
+
+***
+
 May 2, 2022 - <br/>
 Tim Hinga - 
 Completed: Learning Aura components
