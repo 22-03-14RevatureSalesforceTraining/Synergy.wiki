@@ -1,3 +1,21 @@
+May 4, 2022 <br/>
+Tim Hinga - 
+Completed: Did presentation, won hackathon! Peer review forms
+To Do: Prepare for PD1, portfolio pt 2
+Roadblocks: Tired from hackathon
+
+Deepika Chandran - 
+Completed: Submit portfolio part 2, peer review forms, presentation, won!
+To Do: Learn more about LWC and javascript
+Roadblocks: Personal commitments
+
+Carlos Concepcion - 
+Completed: Won hackathon! Presentation, peer review forms
+To Do: Learn about LWC, complete portfolio, catch up on sleep
+Roadblocks: Lack of sleep
+
+***
+
 May 3, 2022 <br/>
 Tim Hinga - 
 Completed: Pokedex, basic battler, quizzes
